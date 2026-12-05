@@ -72,7 +72,7 @@ The assistant retrieves the recorded income and provides a monthly income summar
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <(https://github.com/petrolopatkin/Ai-Powered-Personal-Finance-Assistant)>
 cd ai-agent-learning
 ```
 ### 2. Create and activate virtual environment 
